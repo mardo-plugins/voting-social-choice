@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="775" viewBox="0 0 900 775">
+<title>Hamilton chamber</title><desc>25 seats   ·   6 groups   ·   5100 total weight. Lower Gallagher values mean seat shares track population shares more closely.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="900" height="775" rx="12" fill="#FCFDFD"/>
+<rect x="36" y="26" width="22" height="5" rx="2" fill="#00786F"/><text x="68" y="33" font-size="12" fill="#00786F" font-weight="700" text-anchor="start">VOTING    /    APPORTIONMENT</text>
+<text x="36" y="72" font-size="30" fill="#142D41" font-weight="700" text-anchor="start">Hamilton chamber</text><text x="36" y="99" font-size="15" fill="#496374" font-weight="500" text-anchor="start">25 seats   ·   6 groups   ·   5100 total weight</text>
+<circle cx="196.44" cy="385.54" r="20" fill="#126C73"/>
+<circle cx="259.24" cy="384.05" r="20" fill="#126C73"/>
+<circle cx="321.69" cy="387.62" r="20" fill="#126C73"/>
+<circle cx="216.98" cy="315.58" r="20" fill="#CE6339"/>
+<circle cx="288.28" cy="313.94" r="20" fill="#CE6339"/>
+<circle cx="256.4" cy="254.25" r="20" fill="#CE6339"/>
+<circle cx="356.07" cy="328.07" r="20" fill="#CE6339"/>
+<circle cx="341.94" cy="260.28" r="20" fill="#CE6339"/>
+<circle cx="311.51" cy="206.5" r="20" fill="#CE6339"/>
+<circle cx="377.83" cy="176.21" r="20" fill="#CE6339"/>
+<circle cx="415.62" cy="293.69" r="20" fill="#445091"/>
+<circle cx="412.05" cy="231.24" r="20" fill="#BD8937"/>
+<circle cx="450" cy="165.83" r="20" fill="#BD8937"/>
+<circle cx="487.95" cy="231.24" r="20" fill="#BD8937"/>
+<circle cx="484.38" cy="293.69" r="20" fill="#BD8937"/>
+<circle cx="522.17" cy="176.21" r="20" fill="#BD8937"/>
+<circle cx="588.49" cy="206.5" r="20" fill="#BD8937"/>
+<circle cx="558.06" cy="260.28" r="20" fill="#BD8937"/>
+<circle cx="543.93" cy="328.07" r="20" fill="#934667"/>
+<circle cx="643.6" cy="254.25" r="20" fill="#934667"/>
+<circle cx="611.72" cy="313.94" r="20" fill="#934667"/>
+<circle cx="683.02" cy="315.58" r="20" fill="#3F83AA"/>
+<circle cx="578.31" cy="387.62" r="20" fill="#3F83AA"/>
+<circle cx="640.76" cy="384.05" r="20" fill="#3F83AA"/>
+<circle cx="703.56" cy="385.54" r="20" fill="#3F83AA"/>
+<text x="450" y="392" font-size="34" fill="#142D41" font-weight="700" text-anchor="middle">25</text>
+<text x="450" y="415" font-size="13" fill="#496374" font-weight="500" text-anchor="middle">SEATS</text>
+<rect x="36" y="462" width="12" height="12" rx="3" fill="#126C73"/><text x="55" y="474" font-size="14" fill="#142D41" font-weight="500" text-anchor="start">A   Central</text><text x="282" y="474" font-size="14" fill="#496374" font-weight="700" text-anchor="end">3</text>
+<rect x="314" y="462" width="12" height="12" rx="3" fill="#CE6339"/><text x="333" y="474" font-size="14" fill="#142D41" font-weight="500" text-anchor="start">B   East</text><text x="560" y="474" font-size="14" fill="#496374" font-weight="700" text-anchor="end">7</text>
+<rect x="592" y="462" width="12" height="12" rx="3" fill="#445091"/><text x="611" y="474" font-size="14" fill="#142D41" font-weight="500" text-anchor="start">C   Islands</text><text x="838" y="474" font-size="14" fill="#496374" font-weight="700" text-anchor="end">1</text>
+<rect x="36" y="489" width="12" height="12" rx="3" fill="#BD8937"/><text x="55" y="501" font-size="14" fill="#142D41" font-weight="500" text-anchor="start">D   North</text><text x="282" y="501" font-size="14" fill="#496374" font-weight="700" text-anchor="end">7</text>
+<rect x="314" y="489" width="12" height="12" rx="3" fill="#934667"/><text x="333" y="501" font-size="14" fill="#142D41" font-weight="500" text-anchor="start">E   South</text><text x="560" y="501" font-size="14" fill="#496374" font-weight="700" text-anchor="end">3</text>
+<rect x="592" y="489" width="12" height="12" rx="3" fill="#3F83AA"/><text x="611" y="501" font-size="14" fill="#142D41" font-weight="500" text-anchor="start">F   West</text><text x="838" y="501" font-size="14" fill="#496374" font-weight="700" text-anchor="end">4</text>
+<text x="36" y="548" font-size="12" fill="#496374" font-weight="500" text-anchor="start">METHOD</text>
+<text x="238" y="548" font-size="12" fill="#496374" font-weight="500" text-anchor="start">GALLAGHER INDEX</text>
+<text x="864" y="548" font-size="12" fill="#496374" font-weight="500" text-anchor="end">QUOTA BREACHES</text>
+<text x="36" y="576" font-size="15" fill="#142D41" font-weight="700" text-anchor="start">Hamilton</text>
+<rect x="238" y="561" width="337" height="18" rx="4" fill="#E5EEF1"/>
+<rect x="238" y="561" width="286.48" height="18" rx="4" fill="#00786F"/>
+<text x="649" y="576" font-size="15" fill="#496374" font-weight="500" text-anchor="end">2.859</text>
+<text x="864" y="576" font-size="15" fill="#142D41" font-weight="700" text-anchor="end">0</text>
+<text x="36" y="612" font-size="15" fill="#142D41" font-weight="700" text-anchor="start">Jefferson</text>
+<rect x="238" y="597" width="337" height="18" rx="4" fill="#E5EEF1"/>
+<rect x="238" y="597" width="337" height="18" rx="4" fill="#00786F"/>
+<text x="649" y="612" font-size="15" fill="#496374" font-weight="500" text-anchor="end">3.363</text>
+<text x="864" y="612" font-size="15" fill="#142D41" font-weight="700" text-anchor="end">0</text>
+<text x="36" y="648" font-size="15" fill="#142D41" font-weight="700" text-anchor="start">Webster</text>
+<rect x="238" y="633" width="337" height="18" rx="4" fill="#E5EEF1"/>
+<rect x="238" y="633" width="312.76" height="18" rx="4" fill="#00786F"/>
+<text x="649" y="648" font-size="15" fill="#496374" font-weight="500" text-anchor="end">3.122</text>
+<text x="864" y="648" font-size="15" fill="#142D41" font-weight="700" text-anchor="end">0</text>
+<text x="36" y="684" font-size="15" fill="#142D41" font-weight="700" text-anchor="start">Huntington-Hill</text>
+<rect x="238" y="669" width="337" height="18" rx="4" fill="#E5EEF1"/>
+<rect x="238" y="669" width="286.48" height="18" rx="4" fill="#00786F"/>
+<text x="649" y="684" font-size="15" fill="#496374" font-weight="500" text-anchor="end">2.859</text>
+<text x="864" y="684" font-size="15" fill="#142D41" font-weight="700" text-anchor="end">0</text>
+<rect x="36" y="723" width="828" height="1" rx="0" fill="#E5EEF1"/><text x="36" y="752" font-size="13" fill="#496374" font-weight="500" text-anchor="start">Lower Gallagher values mean seat shares track population shares more closely.</text>
+</g></svg>

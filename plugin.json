@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "mardo.voting-social-choice",
+  "name": "Voting & Social Choice",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Compare ranked, approval and score outcomes, audit transferable votes, and apportion seats with Markdown reports and SVG charts.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id": "voting.preview", "title": "Voting · Preview election or seat chart"},
+    {"id": "voting.report", "title": "Voting · Copy Markdown audit"},
+    {"id": "voting.svg", "title": "Voting · Copy SVG chart"},
+    {"id": "voting.example", "title": "Voting · Copy example block"}
+  ]
+}

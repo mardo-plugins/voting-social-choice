@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="496" viewBox="0 0 900 496">
+<title>Pairwise dominance</title><desc>Condorcet winner   B. Each cell counts votes for the row over the column. Teal wins, peach loses and grey ties.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="900" height="496" rx="12" fill="#FCFDFD"/>
+<rect x="36" y="26" width="22" height="5" rx="2" fill="#00786F"/><text x="68" y="33" font-size="12" fill="#00786F" font-weight="700" text-anchor="start">VOTING    /    HEAD TO HEAD</text>
+<text x="36" y="72" font-size="30" fill="#142D41" font-weight="700" text-anchor="start">Pairwise dominance</text><text x="36" y="99" font-size="15" fill="#496374" font-weight="500" text-anchor="start">Condorcet winner   B</text>
+<text x="338" y="138" font-size="15" fill="#496374" font-weight="700" text-anchor="middle">A</text>
+<text x="245" y="200.5" font-size="14" fill="#142D41" font-weight="700" text-anchor="end">A</text>
+<rect x="261" y="152" width="151" height="84" rx="5" fill="#E5EEF1"/>
+<text x="336.5" y="199.5" font-size="19" fill="#496374" font-weight="700" text-anchor="middle">–</text>
+<rect x="415" y="152" width="151" height="84" rx="5" fill="#FCE0D2"/>
+<text x="490.5" y="199.5" font-size="19" fill="#86381F" font-weight="700" text-anchor="middle">42</text>
+<rect x="569" y="152" width="151" height="84" rx="5" fill="#FCE0D2"/>
+<text x="644.5" y="199.5" font-size="19" fill="#86381F" font-weight="700" text-anchor="middle">42</text>
+<text x="492" y="138" font-size="15" fill="#496374" font-weight="700" text-anchor="middle">B</text>
+<text x="245" y="287.5" font-size="14" fill="#142D41" font-weight="700" text-anchor="end">B</text>
+<rect x="261" y="239" width="151" height="84" rx="5" fill="#00786F"/>
+<text x="336.5" y="286.5" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">58</text>
+<rect x="415" y="239" width="151" height="84" rx="5" fill="#E5EEF1"/>
+<text x="490.5" y="286.5" font-size="19" fill="#496374" font-weight="700" text-anchor="middle">–</text>
+<rect x="569" y="239" width="151" height="84" rx="5" fill="#00786F"/>
+<text x="644.5" y="286.5" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">77</text>
+<text x="646" y="138" font-size="15" fill="#496374" font-weight="700" text-anchor="middle">C</text>
+<text x="245" y="374.5" font-size="14" fill="#142D41" font-weight="700" text-anchor="end">C</text>
+<rect x="261" y="326" width="151" height="84" rx="5" fill="#00786F"/>
+<text x="336.5" y="373.5" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">58</text>
+<rect x="415" y="326" width="151" height="84" rx="5" fill="#FCE0D2"/>
+<text x="490.5" y="373.5" font-size="19" fill="#86381F" font-weight="700" text-anchor="middle">23</text>
+<rect x="569" y="326" width="151" height="84" rx="5" fill="#E5EEF1"/>
+<text x="644.5" y="373.5" font-size="19" fill="#496374" font-weight="700" text-anchor="middle">–</text>
+<rect x="36" y="444" width="828" height="1" rx="0" fill="#E5EEF1"/><text x="36" y="473" font-size="13" fill="#496374" font-weight="500" text-anchor="start">Each cell counts votes for the row over the column. Teal wins, peach loses and grey ties.</text>
+</g></svg>
